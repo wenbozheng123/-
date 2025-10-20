@@ -1,0 +1,5 @@
+__pycache__/  # Python缓存文件
+*.log         # 日志文件
+venv/         # 如果你有虚拟环境，忽略它
+.git/         # 如果用Git，忽略Git目录
+*.txt         # 除了requirements.txt，其他txt可忽略（可选）
